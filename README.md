@@ -363,4 +363,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/Vishuji2004/LeetCodeSolve/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
+## Database
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0175-combine-two-tables](https://github.com/Vishuji2004/LeetCodeSolve/tree/main/0175-combine-two-tables/) | Easy |
 <!---LeetCode Topics End-->
