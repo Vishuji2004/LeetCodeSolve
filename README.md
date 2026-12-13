@@ -24,6 +24,7 @@
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Vishuji2004/LeetCodeSolve/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
 | [1668-maximum-repeating-substring](https://github.com/Vishuji2004/LeetCodeSolve/tree/main/1668-maximum-repeating-substring/) | Easy |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Vishuji2004/LeetCodeSolve/tree/main/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
+| [1844-replace-all-digits-with-characters](https://github.com/Vishuji2004/LeetCodeSolve/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [2409-count-days-spent-together](https://github.com/Vishuji2004/LeetCodeSolve/tree/main/2409-count-days-spent-together/) | Easy |
 | [2900-longest-unequal-adjacent-groups-subsequence-i](https://github.com/Vishuji2004/LeetCodeSolve/tree/main/2900-longest-unequal-adjacent-groups-subsequence-i/) | Easy |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/Vishuji2004/LeetCodeSolve/tree/main/2914-minimum-number-of-changes-to-make-binary-string-beautiful/) | Medium |
