@@ -63,6 +63,7 @@
 | [1352-product-of-the-last-k-numbers](https://github.com/Vishuji2004/LeetCodeSolve/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Vishuji2004/LeetCodeSolve/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Vishuji2004/LeetCodeSolve/tree/main/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
+| [1992-find-all-groups-of-farmland](https://github.com/Vishuji2004/LeetCodeSolve/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Vishuji2004/LeetCodeSolve/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/Vishuji2004/LeetCodeSolve/tree/main/2091-removing-minimum-and-maximum-from-array/) | Medium |
 | [2256-minimum-average-difference](https://github.com/Vishuji2004/LeetCodeSolve/tree/main/2256-minimum-average-difference/) | Medium |
@@ -195,6 +196,7 @@
 | [0279-perfect-squares](https://github.com/Vishuji2004/LeetCodeSolve/tree/main/0279-perfect-squares/) | Medium |
 | [0301-remove-invalid-parentheses](https://github.com/Vishuji2004/LeetCodeSolve/tree/main/0301-remove-invalid-parentheses/) | Hard |
 | [0365-water-and-jug-problem](https://github.com/Vishuji2004/LeetCodeSolve/tree/main/0365-water-and-jug-problem/) | Medium |
+| [1992-find-all-groups-of-farmland](https://github.com/Vishuji2004/LeetCodeSolve/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Vishuji2004/LeetCodeSolve/tree/main/3619-count-islands-with-total-value-divisible-by-k/) | Medium |
 ## Knapsack Problem
 | Problem Name | Difficulty |
@@ -231,6 +233,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0835-image-overlap](https://github.com/Vishuji2004/LeetCodeSolve/tree/main/0835-image-overlap/) | Medium |
+| [1992-find-all-groups-of-farmland](https://github.com/Vishuji2004/LeetCodeSolve/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Vishuji2004/LeetCodeSolve/tree/main/2267-check-if-there-is-a-valid-parentheses-string-path/) | Hard |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Vishuji2004/LeetCodeSolve/tree/main/3619-count-islands-with-total-value-divisible-by-k/) | Medium |
 | [3665-twisted-mirror-path-count](https://github.com/Vishuji2004/LeetCodeSolve/tree/main/3665-twisted-mirror-path-count/) | Medium |
@@ -242,6 +245,7 @@
 | [0257-binary-tree-paths](https://github.com/Vishuji2004/LeetCodeSolve/tree/main/0257-binary-tree-paths/) | Easy |
 | [0365-water-and-jug-problem](https://github.com/Vishuji2004/LeetCodeSolve/tree/main/0365-water-and-jug-problem/) | Medium |
 | [0501-find-mode-in-binary-search-tree](https://github.com/Vishuji2004/LeetCodeSolve/tree/main/0501-find-mode-in-binary-search-tree/) | Easy |
+| [1992-find-all-groups-of-farmland](https://github.com/Vishuji2004/LeetCodeSolve/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Vishuji2004/LeetCodeSolve/tree/main/2265-count-nodes-equal-to-average-of-subtree/) | Medium |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Vishuji2004/LeetCodeSolve/tree/main/3619-count-islands-with-total-value-divisible-by-k/) | Medium |
 ## Backtracking
