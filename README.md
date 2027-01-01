@@ -177,6 +177,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0096-unique-binary-search-trees](https://github.com/Vishuji2004/LeetCodeSolve/tree/main/0096-unique-binary-search-trees/) | Medium |
+| [0278-first-bad-version](https://github.com/Vishuji2004/LeetCodeSolve/tree/main/0278-first-bad-version/) | Easy |
 | [0501-find-mode-in-binary-search-tree](https://github.com/Vishuji2004/LeetCodeSolve/tree/main/0501-find-mode-in-binary-search-tree/) | Easy |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Vishuji2004/LeetCodeSolve/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Vishuji2004/LeetCodeSolve/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
@@ -386,4 +387,8 @@
 | [0182-duplicate-emails](https://github.com/Vishuji2004/LeetCodeSolve/tree/main/0182-duplicate-emails/) | Easy |
 | [0183-customers-who-never-order](https://github.com/Vishuji2004/LeetCodeSolve/tree/main/0183-customers-who-never-order/) | Easy |
 | [0184-department-highest-salary](https://github.com/Vishuji2004/LeetCodeSolve/tree/main/0184-department-highest-salary/) | Medium |
+## Interactive
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0278-first-bad-version](https://github.com/Vishuji2004/LeetCodeSolve/tree/main/0278-first-bad-version/) | Easy |
 <!---LeetCode Topics End-->
