@@ -62,6 +62,7 @@
 | [0120-triangle](https://github.com/Vishuji2004/LeetCodeSolve/tree/main/0120-triangle/) | Medium |
 | [0169-majority-element](https://github.com/Vishuji2004/LeetCodeSolve/tree/main/0169-majority-element/) | Easy |
 | [0485-max-consecutive-ones](https://github.com/Vishuji2004/LeetCodeSolve/tree/main/0485-max-consecutive-ones/) | Easy |
+| [0645-set-mismatch](https://github.com/Vishuji2004/LeetCodeSolve/tree/main/0645-set-mismatch/) | Easy |
 | [0835-image-overlap](https://github.com/Vishuji2004/LeetCodeSolve/tree/main/0835-image-overlap/) | Medium |
 | [1352-product-of-the-last-k-numbers](https://github.com/Vishuji2004/LeetCodeSolve/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
 | [1470-shuffle-the-array](https://github.com/Vishuji2004/LeetCodeSolve/tree/main/1470-shuffle-the-array/) | Easy |
@@ -162,6 +163,7 @@
 | ------- | ------- |
 | [0231-power-of-two](https://github.com/Vishuji2004/LeetCodeSolve/tree/main/0231-power-of-two/) | Easy |
 | [0389-find-the-difference](https://github.com/Vishuji2004/LeetCodeSolve/tree/main/0389-find-the-difference/) | Easy |
+| [0645-set-mismatch](https://github.com/Vishuji2004/LeetCodeSolve/tree/main/0645-set-mismatch/) | Easy |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/Vishuji2004/LeetCodeSolve/tree/main/3644-maximum-k-to-sort-a-permutation/) | Medium |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Vishuji2004/LeetCodeSolve/tree/main/3882-minimum-xor-path-in-a-grid/) | Medium |
 | [3954-sum-of-compatible-numbers-in-range-i](https://github.com/Vishuji2004/LeetCodeSolve/tree/main/3954-sum-of-compatible-numbers-in-range-i/) | Easy |
@@ -219,6 +221,7 @@
 | [0160-intersection-of-two-linked-lists](https://github.com/Vishuji2004/LeetCodeSolve/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
 | [0169-majority-element](https://github.com/Vishuji2004/LeetCodeSolve/tree/main/0169-majority-element/) | Easy |
 | [0389-find-the-difference](https://github.com/Vishuji2004/LeetCodeSolve/tree/main/0389-find-the-difference/) | Easy |
+| [0645-set-mismatch](https://github.com/Vishuji2004/LeetCodeSolve/tree/main/0645-set-mismatch/) | Easy |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Vishuji2004/LeetCodeSolve/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
 | [1796-second-largest-digit-in-a-string](https://github.com/Vishuji2004/LeetCodeSolve/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Vishuji2004/LeetCodeSolve/tree/main/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
@@ -232,6 +235,7 @@
 | [0018-4sum](https://github.com/Vishuji2004/LeetCodeSolve/tree/main/0018-4sum/) | Medium |
 | [0169-majority-element](https://github.com/Vishuji2004/LeetCodeSolve/tree/main/0169-majority-element/) | Easy |
 | [0389-find-the-difference](https://github.com/Vishuji2004/LeetCodeSolve/tree/main/0389-find-the-difference/) | Easy |
+| [0645-set-mismatch](https://github.com/Vishuji2004/LeetCodeSolve/tree/main/0645-set-mismatch/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Vishuji2004/LeetCodeSolve/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Vishuji2004/LeetCodeSolve/tree/main/2333-minimum-sum-of-squared-difference/) | Medium |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Vishuji2004/LeetCodeSolve/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
