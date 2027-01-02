@@ -65,6 +65,7 @@
 | [1352-product-of-the-last-k-numbers](https://github.com/Vishuji2004/LeetCodeSolve/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Vishuji2004/LeetCodeSolve/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Vishuji2004/LeetCodeSolve/tree/main/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
+| [1929-concatenation-of-array](https://github.com/Vishuji2004/LeetCodeSolve/tree/main/1929-concatenation-of-array/) | Easy |
 | [1992-find-all-groups-of-farmland](https://github.com/Vishuji2004/LeetCodeSolve/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Vishuji2004/LeetCodeSolve/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Vishuji2004/LeetCodeSolve/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
@@ -269,6 +270,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0258-add-digits](https://github.com/Vishuji2004/LeetCodeSolve/tree/main/0258-add-digits/) | Easy |
+| [1929-concatenation-of-array](https://github.com/Vishuji2004/LeetCodeSolve/tree/main/1929-concatenation-of-array/) | Easy |
 | [2295-replace-elements-in-an-array](https://github.com/Vishuji2004/LeetCodeSolve/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [3498-reverse-degree-of-a-string](https://github.com/Vishuji2004/LeetCodeSolve/tree/main/3498-reverse-degree-of-a-string/) | Easy |
 ## Number Theory
