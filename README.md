@@ -63,6 +63,7 @@
 | [0169-majority-element](https://github.com/Vishuji2004/LeetCodeSolve/tree/main/0169-majority-element/) | Easy |
 | [0835-image-overlap](https://github.com/Vishuji2004/LeetCodeSolve/tree/main/0835-image-overlap/) | Medium |
 | [1352-product-of-the-last-k-numbers](https://github.com/Vishuji2004/LeetCodeSolve/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
+| [1470-shuffle-the-array](https://github.com/Vishuji2004/LeetCodeSolve/tree/main/1470-shuffle-the-array/) | Easy |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Vishuji2004/LeetCodeSolve/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Vishuji2004/LeetCodeSolve/tree/main/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
 | [1929-concatenation-of-array](https://github.com/Vishuji2004/LeetCodeSolve/tree/main/1929-concatenation-of-array/) | Easy |
